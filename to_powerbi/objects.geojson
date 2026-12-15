@@ -1051,6 +1051,10 @@
 { "type": "Feature", "properties": { "infrastructure_object_id": "node_838", "color": "rgba(139, 92, 246, 0.4)", "strokeColor": "rgba(139, 92, 246, 0.4)", "strokeWidth": 1.0 }, "geometry": { "type": "Point", "coordinates": [ 11.37256, 54.6272 ] } },
 { "type": "Feature", "properties": { "infrastructure_object_id": "node_839", "color": "rgba(34, 197, 94, 0.4)", "strokeColor": "rgba(34, 197, 94, 0.4)", "strokeWidth": 1.0 }, "geometry": { "type": "Point", "coordinates": [ 6.96895, 56.84065 ] } },
 { "type": "Feature", "properties": { "infrastructure_object_id": "node_840", "color": "rgba(34, 197, 94, 0.4)", "strokeColor": "rgba(34, 197, 94, 0.4)", "strokeWidth": 1.0 }, "geometry": { "type": "Point", "coordinates": [ 11.36689, 54.65669 ] } },
-{ "type": "Feature", "properties": { "infrastructure_object_id": "node_844", "color": "rgba(139, 92, 246, 1)", "strokeColor": "rgba(139, 92, 246, 1)", "strokeWidth": 1.0 }, "geometry": { "type": "Point", "coordinates": [ 4.308261, 51.33051 ] } }
+{ "type": "Feature", "properties": { "infrastructure_object_id": "node_844", "color": "rgba(139, 92, 246, 1)", "strokeColor": "rgba(139, 92, 246, 1)", "strokeWidth": 1.0 }, "geometry": { "type": "Point", "coordinates": [ 4.308261, 51.33051 ] } },
+{ "type": "Feature", "properties": { "infrastructure_object_id": "node_850", "color": "rgba(40, 40, 40, 1)", "strokeColor": "rgba(40, 40, 40, 1)", "strokeWidth": 1.0 }, "geometry": { "type": "Point", "coordinates": [ -22.575969, 64.026925 ] } },
+{ "type": "Feature", "properties": { "infrastructure_object_id": "node_851", "color": "rgba(40, 40, 40, 1)", "strokeColor": "rgba(40, 40, 40, 1)", "strokeWidth": 1.0 }, "geometry": { "type": "Point", "coordinates": [ -22.576086, 64.026869 ] } },
+{ "type": "Feature", "properties": { "infrastructure_object_id": "node_852", "color": "rgba(40, 40, 40, 1)", "strokeColor": "rgba(40, 40, 40, 1)", "strokeWidth": 1.0 }, "geometry": { "type": "Point", "coordinates": [ -22.577758, 64.025219 ] } },
+{ "type": "Feature", "properties": { "infrastructure_object_id": "node_853", "color": "rgba(40, 40, 40, 1)", "strokeColor": "rgba(40, 40, 40, 1)", "strokeWidth": 1.0 }, "geometry": { "type": "Point", "coordinates": [ -22.578525, 64.025128 ] } }
 ]
 }
